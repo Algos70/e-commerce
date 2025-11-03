@@ -1,0 +1,6 @@
+[submodule "monolith-api"]
+	path = monolith-api
+	url = https://github.com/Algos70/monolith-api.git
+[submodule "web-client"]
+	path = web-client
+	url = https://github.com/Algos70/web-client.git
