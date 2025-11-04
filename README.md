@@ -16,3 +16,7 @@ git submodule update --init --recursive
 ```
 
 Both methods will ensure that all submodules are properly initialized and updated along with the main repository.
+
+## Admin user
+# Username: admin2
+# Password: 123
